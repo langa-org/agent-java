@@ -92,9 +92,10 @@ public class UserService {
 
 
 🔍 Roadmap & Improvements
-| Area |	Description |	Priority |
-| :---------------------: | :----------------------------------------------:|:------------------------------------------------:|
-|Environment setup	Validate required env variables before initialization |	🔥 High |
+
+| Area                     |Description                                     |	Priority                                       |
+|:------------------------:|:----------------------------------------------:|:------------------------------------------------:|
+|Environment setup |	Validate required env variables before initialization |	🔥 High |
 |Error resilience |	Prevent monitoring exceptions from breaking business logic |	🔥 High |
 |Thread safety	| Guarantee concurrency safety in buffers |	🔥 High |
 |Testing |	Add mocks for BuffersFactory and metrics buffers |	🔥 High |
@@ -113,7 +114,7 @@ Node.js — middleware and function wrappers
 
 All versions will share a common JSON schema for metrics exchange:
 
-{
+``{
   "method": "getUserById",
   "duration": 32,
   "status": "SUCCESS",
@@ -121,7 +122,8 @@ All versions will share a common JSON schema for metrics exchange:
   "httpMethod": "GET",
   "httpStatus": 200,
   "timestamp": 1730473000000
-}
+}``
+
 
 🤝 Contributing
 
@@ -136,11 +138,6 @@ mvn clean install
 Then open an issue or PR following our contribution guidelines
 .
 
-📜 License
-
-This project is licensed under the Apache 2.0 License.
-See the LICENSE
- file for details.
 
 📘 Related Resources
 
@@ -151,3 +148,26 @@ See the LICENSE
 🪶 Python Agent Repository (coming soon)
 
 ⚙️ Node.js Agent Repository (coming soon)
+
+
+
+## 📄 Licence
+
+This project is under Apache 2.0 license. Check [LICENSE](../LICENSE) for details.
+
+## 🔗 Relevant Links
+
+- [Documentation](https://github.com/langa-org/langa)
+- [Examples](https://github.com/langa-org/langa/tree/main/examples)
+- [Changelog](CHANGELOG.md)
+- [Issues](https://github.com/langa-org/langa/issues)
+
+## 💬 Support
+
+- 📧 Email : contact@capricedumardi.com
+- 🐛 Issues : [GitHub Issues](https://github.com/langa-org/langa/issues)
+
+---
+
+Built with ❤️ by  [Caprice du Mardi](https://github.com/langa-org)
+
